@@ -26,7 +26,8 @@
     {
       "description": "A new Debian base carries a new wlroots, which is a dwl port",
       "matchPackageNames": [
-        "debian"
+        "debian",
+        "docker.io/library/debian"
       ],
       "matchUpdateTypes": [
         "major"
