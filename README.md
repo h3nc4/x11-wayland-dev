@@ -19,7 +19,7 @@ Build a checkout without installing anything on the host:
 docker run --rm \
   --user "$(id -u):$(id -g)" \
   -v "${PWD}:/workspaces" \
-  h3nc4/x11-wayland-dev:8 \
+  ghcr.io/h3nc4/x11-wayland-dev:8 \
   make
 ```
 
