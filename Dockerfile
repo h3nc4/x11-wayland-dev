@@ -18,7 +18,7 @@
 # One toolchain for dwm, st, dmenu, sxac and dwl, so each of those repositories pins
 # one tag instead of keeping its own apt list.
 
-FROM docker.io/library/debian:sid-slim@sha256:40de50ee520dad8e29b19eaed883976b79ec3af4c9d69aaf0425b24db32df6df
+FROM docker.io/library/debian:sid-slim@sha256:519babd7eb8bea95d110bfcd2c322c1a4ddb453dcba0aec454073917eec5d28a
 
 ARG USER="dev"
 ARG UID="1000"
